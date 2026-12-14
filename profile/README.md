@@ -1,43 +1,35 @@
 <div align="center">
 
 # INDEXT DATA LAB
-### Expert-Vetted AI & MVP Development
+### Data and AI engineering for US companies and international teams
 
-We build Day 1-ready infrastructure with automated testing, documentation, and CI/CD pipelines from the start.
+Founded in 2021, Indext Data Lab is a Top Rated Plus agency on Upwork based in Belgrade, Serbia.
+Our owner and CEO, [Eugene Tsaplin](https://www.upwork.com/freelancers/indextdatalab), holds Upwork’s Expert-Vetted distinction.
 
-<a href="https://www.upwork.com/agencies/1474091721935302656/">
-  <img src="https://img.shields.io/badge/Upwork-Expert--Vetted-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Expert Vetted Top 1%">
-</a>
-<a href="https://www.upwork.com/agencies/1474091721935302656/">
-  <img src="https://img.shields.io/badge/Job%20Success-100%25-14a800?style=for-the-badge" alt="100% Job Success">
-</a>
-<a href="https://indext.io">
-  <img src="https://img.shields.io/badge/Revenue-%241M%2B-14a800?style=for-the-badge" alt="$1M+ Revenue">
-</a>
 <br/>
 <br/>
 
-[**View Upwork Profile**](https://www.upwork.com/agencies/1474091721935302656/) • [**Visit Indext.io**](https://indext.io/?utm_source=github&utm_medium=readme) • [**Connect on LinkedIn**](https://www.linkedin.com/company/indext-data-lab/) • [**Explore our AI agent marketplace**](https://indext.io/agent-marketplace)
+[**View Upwork Profile**](https://www.upwork.com/agencies/1474091721935302656/) • [**Visit Indext.io**](https://indext.io/?utm_source=github&utm_medium=readme) • [**Connect on LinkedIn**](https://www.linkedin.com/company/indext-data-lab/) • [**Custom AI agent development**](https://indext.io/services/ai-agents)
 
 </div>
 
 ---
 
-## Our 60-Day Approach
+## How we work
 
-We solve your business problem first — then we code. Our process prevents budget waste by validating feasibility before any development begins.
+We start with a free 20–30 minute call. Within two business days, we send a written scope and a fixed price for the first stage. First stages start at $5,000. We agree on the delivery timeline after reviewing the scope. We share weekly demos and keep the code and repository in your accounts from day one.
 
-### Phase 1: Blueprint (Days 0-14)
+### Phase 1 · Blueprint
 * **Discovery & Feasibility:** We stress-test the idea against technical and budget constraints to ensure it’s truly viable.
 * **Stack Selection:** We choose pragmatic tools that fit your long-term goals, avoiding unnecessary complexity and costly overengineering.
 * **Deliverable:** A validated architectural roadmap and technical execution plan.
 
-### Phase 2: Core Build (Days 15-45)
+### Phase 2 · Core build
 * **Engineering:** Development of a “Working Alpha” using Python or Go, focused on core functionality and real-world usability.
 * **Infrastructure:** Setup of secure development and staging environments with baseline security best practices from day one.
 * **Deliverable:** A functional system ready for internal testing and iteration.
 
-### Phase 3: Launch (Days 46-60)
+### Phase 3 · Launch
 * **Testing & Deployment:** Structured testing, bug fixing, and production deployment to ensure production readiness for MVP scope.
 * **Handover:** Full IP transfer. You own the codebase, infrastructure access, and documentation.
 * **Deliverable:** A market-ready MVP you fully control.
@@ -109,9 +101,7 @@ community can use.
 
 ---
 
-###
-Visit one of our profiles and
-**get a feasibility audit in 12 hours.**
+### [Discuss your project with us](https://indext.io/#project-brief)
 
 [**View Upwork Profile**](https://www.upwork.com/agencies/1474091721935302656/) • [**Visit Indext.io**](https://indext.io/) • [**Connect on LinkedIn**](https://www.linkedin.com/company/indext-data-lab/)
 
