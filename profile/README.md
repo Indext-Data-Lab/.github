@@ -15,9 +15,7 @@ Our owner and CEO, [Eugene Tsaplin](https://www.upwork.com/freelancers/indextdat
 | Project | What you can try |
 |---|---|
 | [Candidate search with pgvector](https://github.com/Indext-Data-Lab/pgvector-talent-search) | Compare keyword, semantic and hybrid search on 60 fictional profiles. Inspect the results or score the shortlists blind. |
-| [Windows UI detector](https://github.com/Indext-Data-Lab/windows-ui-synth#try-the-detector) | Run a YOLO11s detector on a synthetic sign-in screen locally. The [training notes](https://github.com/Indext-Data-Lab/windows-ui-synth/blob/master/training/README.md#report-and-released-checkpoint) distinguish the original report from the released weights. |
 | [promoPulse on Kaggle](https://www.kaggle.com/datasets/indext-data-lab-ai/promos-dataset) | Explore a daily dataset of e-commerce promotions. |
-| [Indext Stealth Launcher](https://github.com/Indext-Data-Lab/executive-secretary-agent-framework) | Inspect a Windows prototype that connects Microsoft Edge to n8n through a local HTTP agent. |
 
 ## Selected client work
 
