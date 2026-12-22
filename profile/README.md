@@ -39,7 +39,7 @@ We built 650 chatbot personas based on the public records of UK MPs. Analysts ca
 
 ## How we work
 
-We start with a free 20–30 minute call. Within two business days, we send a written scope and a fixed price for the first stage. First stages start at $5,000. We agree on the delivery timeline after reviewing the scope. We share weekly demos and keep the code and repository in your accounts from day one.
+We start with a free 20–30 minute call. Within two business days, we send a written scope and a fixed price for the first stage. We agree on the delivery timeline after reviewing the scope. We share weekly demos and keep the code and repository in your accounts from day one.
 
 Our team works with Python, FastAPI, TypeScript, Go, PostgreSQL, Redis, DuckDB, ClickHouse, Docker, Kubernetes and Terraform. We choose the tools to fit the project.
 
